@@ -1,3 +1,8 @@
+# Open Hand Brush
+
+This is the hand gesture version of Open Brush.  
+It's still under construction.
+
 # Open Brush - Art From All Angles
 
 ![Current Version](https://img.shields.io/github/v/release/icosa-foundation/open-brush)
