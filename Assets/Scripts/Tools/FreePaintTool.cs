@@ -242,6 +242,17 @@ namespace TiltBrush
             Transform rAttachPoint = InputManager.m_Instance.GetBrushControllerAttachPoint();
             Vector3 pos_GS = rAttachPoint.position;
             Quaternion rot_GS = rAttachPoint.rotation * sm_OrientationAdjust;
+
+            // Hand Tracking Support
+            if (InputManager.Brush is HandTrackingControllerInfo handInfo)
+            {
+                Vector3 pinchPoint = handInfo.PinchPoint;
+                if (pinchPoint != Vector3.zero)
+                {
+                    pos_GS = pinchPoint;
+                }
+            }
+
             return (pos_GS, rot_GS);
         }
 

@@ -1059,6 +1059,276 @@ namespace TiltBrush
                     ""isPartOfComposite"": false
                 }
             ]
+        },
+        {
+            ""name"": ""HandTrackingRight"",
+            ""id"": ""e7b0c82f-2c3f-4e6f-9988-123456789abc"",
+            ""actions"": [
+                {
+                    ""name"": ""Pinch"",
+                    ""type"": ""Value"",
+                    ""id"": ""a1b2c3d4-e5f6-7890-1234-567890abcdef"",
+                    ""expectedControlType"": ""Axis"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""Grab"",
+                    ""type"": ""Value"",
+                    ""id"": ""b2c3d4e5-f678-9012-3456-7890abcdef12"",
+                    ""expectedControlType"": ""Axis"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""PalmTap"",
+                    ""type"": ""Button"",
+                    ""id"": ""c3d4e5f6-7890-1234-5678-90abcdef1234"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""ThumbsUp"",
+                    ""type"": ""Button"",
+                    ""id"": ""d4e5f678-9012-3456-7890-abcdef123456"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""ThumbsDown"",
+                    ""type"": ""Button"",
+                    ""id"": ""e5f67890-1234-5678-90ab-cdef12345678"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""PalmPose"",
+                    ""type"": ""Value"",
+                    ""id"": ""f6789012-3456-7890-abcd-ef1234567890"",
+                    ""expectedControlType"": ""Pose"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""IndexTip"",
+                    ""type"": ""Value"",
+                    ""id"": ""abcdef12-3456-7890-abcd-ef1234567890"",
+                    ""expectedControlType"": ""Pose"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""ThumbTip"",
+                    ""type"": ""Value"",
+                    ""id"": ""12345678-90ab-cdef-1234-567890abcdef"",
+                    ""expectedControlType"": ""Pose"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                }
+            ],
+            ""bindings"": [
+                {
+                    ""name"": """",
+                    ""id"": ""11111111-2222-3333-4444-555555555555"",
+                    ""path"": ""<XRHand>{RightHand}/select"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Pinch"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""22222222-3333-4444-5555-666666666666"",
+                    ""path"": ""<XRHand>{RightHand}/squeeze"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Grab"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""33333333-4444-5555-6666-777777777777"",
+                    ""path"": ""<XRHand>{RightHand}/aimPose"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""PalmPose"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""44444444-5555-6666-7777-888888888888"",
+                    ""path"": ""<XRHand>{RightHand}/indexTip"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""IndexTip"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""55555555-6666-7777-8888-999999999999"",
+                    ""path"": ""<XRHand>{RightHand}/thumbTip"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""ThumbTip"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                }
+            ]
+        },
+        {
+            ""name"": ""HandTrackingLeft"",
+            ""id"": ""aaaaa82f-2c3f-4e6f-9988-123456789abc"",
+            ""actions"": [
+                {
+                    ""name"": ""Pinch"",
+                    ""type"": ""Value"",
+                    ""id"": ""bbbbb3d4-e5f6-7890-1234-567890abcdef"",
+                    ""expectedControlType"": ""Axis"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""Grab"",
+                    ""type"": ""Value"",
+                    ""id"": ""cccccd4e5-f678-9012-3456-7890abcdef12"",
+                    ""expectedControlType"": ""Axis"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""PalmTap"",
+                    ""type"": ""Button"",
+                    ""id"": ""ddddde5f6-7890-1234-5678-90abcdef1234"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""ThumbsUp"",
+                    ""type"": ""Button"",
+                    ""id"": ""eeeeef678-9012-3456-7890-abcdef123456"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""ThumbsDown"",
+                    ""type"": ""Button"",
+                    ""id"": ""fffff7890-1234-5678-90ab-cdef12345678"",
+                    ""expectedControlType"": ""Button"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""PalmPose"",
+                    ""type"": ""Value"",
+                    ""id"": ""abcde9012-3456-7890-abcd-ef1234567890"",
+                    ""expectedControlType"": ""Pose"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""IndexTip"",
+                    ""type"": ""Value"",
+                    ""id"": ""bcdef2-3456-7890-abcd-ef1234567890"",
+                    ""expectedControlType"": ""Pose"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                },
+                {
+                    ""name"": ""ThumbTip"",
+                    ""type"": ""Value"",
+                    ""id"": ""cdef678-90ab-cdef-1234-567890abcdef"",
+                    ""expectedControlType"": ""Pose"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true
+                }
+            ],
+            ""bindings"": [
+                {
+                    ""name"": """",
+                    ""id"": ""11111111-2222-3333-4444-555555555555"",
+                    ""path"": ""<XRHand>{LeftHand}/select"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Pinch"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""22222222-3333-4444-5555-666666666666"",
+                    ""path"": ""<XRHand>{LeftHand}/squeeze"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""Grab"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""33333333-4444-5555-6666-777777777777"",
+                    ""path"": ""<XRHand>{LeftHand}/aimPose"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""PalmPose"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""44444444-5555-6666-7777-888888888888"",
+                    ""path"": ""<XRHand>{LeftHand}/indexTip"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""IndexTip"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""55555555-6666-7777-8888-999999999999"",
+                    ""path"": ""<XRHand>{LeftHand}/thumbTip"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""ThumbTip"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                }
+            ]
         }
     ],
     ""controlSchemes"": [
@@ -1164,6 +1434,28 @@ namespace TiltBrush
             m_Wand_PrimaryButton = m_Wand.FindAction("PrimaryButton", throwIfNotFound: true);
             m_Wand_SecondaryTouch = m_Wand.FindAction("SecondaryTouch", throwIfNotFound: true);
             m_Wand_SecondaryButton = m_Wand.FindAction("SecondaryButton", throwIfNotFound: true);
+
+            // HandTrackingRight
+            m_HandTrackingRight = asset.FindActionMap("HandTrackingRight", throwIfNotFound: true);
+            m_HandTrackingRight_Pinch = m_HandTrackingRight.FindAction("Pinch", throwIfNotFound: true);
+            m_HandTrackingRight_Grab = m_HandTrackingRight.FindAction("Grab", throwIfNotFound: true);
+            m_HandTrackingRight_PalmTap = m_HandTrackingRight.FindAction("PalmTap", throwIfNotFound: true);
+            m_HandTrackingRight_ThumbsUp = m_HandTrackingRight.FindAction("ThumbsUp", throwIfNotFound: true);
+            m_HandTrackingRight_ThumbsDown = m_HandTrackingRight.FindAction("ThumbsDown", throwIfNotFound: true);
+            m_HandTrackingRight_PalmPose = m_HandTrackingRight.FindAction("PalmPose", throwIfNotFound: true);
+            m_HandTrackingRight_IndexTip = m_HandTrackingRight.FindAction("IndexTip", throwIfNotFound: true);
+            m_HandTrackingRight_ThumbTip = m_HandTrackingRight.FindAction("ThumbTip", throwIfNotFound: true);
+
+            // HandTrackingLeft
+            m_HandTrackingLeft = asset.FindActionMap("HandTrackingLeft", throwIfNotFound: true);
+            m_HandTrackingLeft_Pinch = m_HandTrackingLeft.FindAction("Pinch", throwIfNotFound: true);
+            m_HandTrackingLeft_Grab = m_HandTrackingLeft.FindAction("Grab", throwIfNotFound: true);
+            m_HandTrackingLeft_PalmTap = m_HandTrackingLeft.FindAction("PalmTap", throwIfNotFound: true);
+            m_HandTrackingLeft_ThumbsUp = m_HandTrackingLeft.FindAction("ThumbsUp", throwIfNotFound: true);
+            m_HandTrackingLeft_ThumbsDown = m_HandTrackingLeft.FindAction("ThumbsDown", throwIfNotFound: true);
+            m_HandTrackingLeft_PalmPose = m_HandTrackingLeft.FindAction("PalmPose", throwIfNotFound: true);
+            m_HandTrackingLeft_IndexTip = m_HandTrackingLeft.FindAction("IndexTip", throwIfNotFound: true);
+            m_HandTrackingLeft_ThumbTip = m_HandTrackingLeft.FindAction("ThumbTip", throwIfNotFound: true);
         }
 
         ~@UnityXRInputAction()
@@ -1171,6 +1463,8 @@ namespace TiltBrush
 #if !UNITY_EDITOR
             Debug.Assert(!m_Brush.enabled, "This will cause a leak and performance issues, UnityXRInputAction.Brush.Disable() has not been called.");
             Debug.Assert(!m_Wand.enabled, "This will cause a leak and performance issues, UnityXRInputAction.Wand.Disable() has not been called.");
+            Debug.Assert(!m_HandTrackingRight.enabled, "This will cause a leak and performance issues, UnityXRInputAction.HandTrackingRight.Disable() has not been called.");
+            Debug.Assert(!m_HandTrackingLeft.enabled, "This will cause a leak and performance issues, UnityXRInputAction.HandTrackingLeft.Disable() has not been called.");
 #endif
         }
 
@@ -1229,6 +1523,13 @@ namespace TiltBrush
         {
             return asset.FindBinding(bindingMask, out action);
         }
+
+        public InputActionMap FindActionMap(string nameOrId, bool throwIfNotFound = false)
+        {
+            return asset.FindActionMap(nameOrId, throwIfNotFound);
+        }
+
+        public IEnumerable<InputActionMap> actionMaps => asset.actionMaps;
 
         // Brush
         private readonly InputActionMap m_Brush;
@@ -1545,6 +1846,211 @@ namespace TiltBrush
             }
         }
         public WandActions @Wand => new WandActions(this);
+
+        // HandTrackingRight
+        private readonly InputActionMap m_HandTrackingRight;
+        private List<IHandTrackingRightActions> m_HandTrackingRightActionsCallbackInterfaces = new List<IHandTrackingRightActions>();
+        private readonly InputAction m_HandTrackingRight_Pinch;
+        private readonly InputAction m_HandTrackingRight_Grab;
+        private readonly InputAction m_HandTrackingRight_PalmTap;
+        private readonly InputAction m_HandTrackingRight_ThumbsUp;
+        private readonly InputAction m_HandTrackingRight_ThumbsDown;
+        private readonly InputAction m_HandTrackingRight_PalmPose;
+        private readonly InputAction m_HandTrackingRight_IndexTip;
+        private readonly InputAction m_HandTrackingRight_ThumbTip;
+        public struct HandTrackingRightActions
+        {
+            private @UnityXRInputAction m_Wrapper;
+            public HandTrackingRightActions(@UnityXRInputAction wrapper) { m_Wrapper = wrapper; }
+            public InputAction @Pinch => m_Wrapper.m_HandTrackingRight_Pinch;
+            public InputAction @Grab => m_Wrapper.m_HandTrackingRight_Grab;
+            public InputAction @PalmTap => m_Wrapper.m_HandTrackingRight_PalmTap;
+            public InputAction @ThumbsUp => m_Wrapper.m_HandTrackingRight_ThumbsUp;
+            public InputAction @ThumbsDown => m_Wrapper.m_HandTrackingRight_ThumbsDown;
+            public InputAction @PalmPose => m_Wrapper.m_HandTrackingRight_PalmPose;
+            public InputAction @IndexTip => m_Wrapper.m_HandTrackingRight_IndexTip;
+            public InputAction @ThumbTip => m_Wrapper.m_HandTrackingRight_ThumbTip;
+            public InputActionMap Get() { return m_Wrapper.m_HandTrackingRight; }
+            public void Enable() { Get().Enable(); }
+            public void Disable() { Get().Disable(); }
+            public bool enabled => Get().enabled;
+            public static implicit operator InputActionMap(HandTrackingRightActions set) { return set.Get(); }
+            public void AddCallbacks(IHandTrackingRightActions instance)
+            {
+                if (instance == null || m_Wrapper.m_HandTrackingRightActionsCallbackInterfaces.Contains(instance)) return;
+                m_Wrapper.m_HandTrackingRightActionsCallbackInterfaces.Add(instance);
+                @Pinch.started += instance.OnPinch;
+                @Pinch.performed += instance.OnPinch;
+                @Pinch.canceled += instance.OnPinch;
+                @Grab.started += instance.OnGrab;
+                @Grab.performed += instance.OnGrab;
+                @Grab.canceled += instance.OnGrab;
+                @PalmTap.started += instance.OnPalmTap;
+                @PalmTap.performed += instance.OnPalmTap;
+                @PalmTap.canceled += instance.OnPalmTap;
+                @ThumbsUp.started += instance.OnThumbsUp;
+                @ThumbsUp.performed += instance.OnThumbsUp;
+                @ThumbsUp.canceled += instance.OnThumbsUp;
+                @ThumbsDown.started += instance.OnThumbsDown;
+                @ThumbsDown.performed += instance.OnThumbsDown;
+                @ThumbsDown.canceled += instance.OnThumbsDown;
+                @PalmPose.started += instance.OnPalmPose;
+                @PalmPose.performed += instance.OnPalmPose;
+                @PalmPose.canceled += instance.OnPalmPose;
+                @IndexTip.started += instance.OnIndexTip;
+                @IndexTip.performed += instance.OnIndexTip;
+                @IndexTip.canceled += instance.OnIndexTip;
+                @ThumbTip.started += instance.OnThumbTip;
+                @ThumbTip.performed += instance.OnThumbTip;
+                @ThumbTip.canceled += instance.OnThumbTip;
+            }
+
+            private void UnregisterCallbacks(IHandTrackingRightActions instance)
+            {
+                @Pinch.started -= instance.OnPinch;
+                @Pinch.performed -= instance.OnPinch;
+                @Pinch.canceled -= instance.OnPinch;
+                @Grab.started -= instance.OnGrab;
+                @Grab.performed -= instance.OnGrab;
+                @Grab.canceled -= instance.OnGrab;
+                @PalmTap.started -= instance.OnPalmTap;
+                @PalmTap.performed -= instance.OnPalmTap;
+                @PalmTap.canceled -= instance.OnPalmTap;
+                @ThumbsUp.started -= instance.OnThumbsUp;
+                @ThumbsUp.performed -= instance.OnThumbsUp;
+                @ThumbsUp.canceled -= instance.OnThumbsUp;
+                @ThumbsDown.started -= instance.OnThumbsDown;
+                @ThumbsDown.performed -= instance.OnThumbsDown;
+                @ThumbsDown.canceled -= instance.OnThumbsDown;
+                @PalmPose.started -= instance.OnPalmPose;
+                @PalmPose.performed -= instance.OnPalmPose;
+                @PalmPose.canceled -= instance.OnPalmPose;
+                @IndexTip.started -= instance.OnIndexTip;
+                @IndexTip.performed -= instance.OnIndexTip;
+                @IndexTip.canceled -= instance.OnIndexTip;
+                @ThumbTip.started -= instance.OnThumbTip;
+                @ThumbTip.performed -= instance.OnThumbTip;
+                @ThumbTip.canceled -= instance.OnThumbTip;
+            }
+
+            public void RemoveCallbacks(IHandTrackingRightActions instance)
+            {
+                if (m_Wrapper.m_HandTrackingRightActionsCallbackInterfaces.Remove(instance))
+                    UnregisterCallbacks(instance);
+            }
+
+            public void SetCallbacks(IHandTrackingRightActions instance)
+            {
+                foreach (var item in m_Wrapper.m_HandTrackingRightActionsCallbackInterfaces)
+                    UnregisterCallbacks(item);
+                m_Wrapper.m_HandTrackingRightActionsCallbackInterfaces.Clear();
+                AddCallbacks(instance);
+            }
+        }
+        public HandTrackingRightActions @HandTrackingRight => new HandTrackingRightActions(this);
+
+        // HandTrackingLeft
+        private readonly InputActionMap m_HandTrackingLeft;
+        private List<IHandTrackingLeftActions> m_HandTrackingLeftActionsCallbackInterfaces = new List<IHandTrackingLeftActions>();
+        private readonly InputAction m_HandTrackingLeft_Pinch;
+        private readonly InputAction m_HandTrackingLeft_Grab;
+        private readonly InputAction m_HandTrackingLeft_PalmTap;
+        private readonly InputAction m_HandTrackingLeft_ThumbsUp;
+        private readonly InputAction m_HandTrackingLeft_ThumbsDown;
+        private readonly InputAction m_HandTrackingLeft_PalmPose;
+        private readonly InputAction m_HandTrackingLeft_IndexTip;
+        private readonly InputAction m_HandTrackingLeft_ThumbTip;
+        public struct HandTrackingLeftActions
+        {
+            private @UnityXRInputAction m_Wrapper;
+            public HandTrackingLeftActions(@UnityXRInputAction wrapper) { m_Wrapper = wrapper; }
+            public InputAction @Pinch => m_Wrapper.m_HandTrackingLeft_Pinch;
+            public InputAction @Grab => m_Wrapper.m_HandTrackingLeft_Grab;
+            public InputAction @PalmTap => m_Wrapper.m_HandTrackingLeft_PalmTap;
+            public InputAction @ThumbsUp => m_Wrapper.m_HandTrackingLeft_ThumbsUp;
+            public InputAction @ThumbsDown => m_Wrapper.m_HandTrackingLeft_ThumbsDown;
+            public InputAction @PalmPose => m_Wrapper.m_HandTrackingLeft_PalmPose;
+            public InputAction @IndexTip => m_Wrapper.m_HandTrackingLeft_IndexTip;
+            public InputAction @ThumbTip => m_Wrapper.m_HandTrackingLeft_ThumbTip;
+            public InputActionMap Get() { return m_Wrapper.m_HandTrackingLeft; }
+            public void Enable() { Get().Enable(); }
+            public void Disable() { Get().Disable(); }
+            public bool enabled => Get().enabled;
+            public static implicit operator InputActionMap(HandTrackingLeftActions set) { return set.Get(); }
+            public void AddCallbacks(IHandTrackingLeftActions instance)
+            {
+                if (instance == null || m_Wrapper.m_HandTrackingLeftActionsCallbackInterfaces.Contains(instance)) return;
+                m_Wrapper.m_HandTrackingLeftActionsCallbackInterfaces.Add(instance);
+                @Pinch.started += instance.OnPinch;
+                @Pinch.performed += instance.OnPinch;
+                @Pinch.canceled += instance.OnPinch;
+                @Grab.started += instance.OnGrab;
+                @Grab.performed += instance.OnGrab;
+                @Grab.canceled += instance.OnGrab;
+                @PalmTap.started += instance.OnPalmTap;
+                @PalmTap.performed += instance.OnPalmTap;
+                @PalmTap.canceled += instance.OnPalmTap;
+                @ThumbsUp.started += instance.OnThumbsUp;
+                @ThumbsUp.performed += instance.OnThumbsUp;
+                @ThumbsUp.canceled += instance.OnThumbsUp;
+                @ThumbsDown.started += instance.OnThumbsDown;
+                @ThumbsDown.performed += instance.OnThumbsDown;
+                @ThumbsDown.canceled += instance.OnThumbsDown;
+                @PalmPose.started += instance.OnPalmPose;
+                @PalmPose.performed += instance.OnPalmPose;
+                @PalmPose.canceled += instance.OnPalmPose;
+                @IndexTip.started += instance.OnIndexTip;
+                @IndexTip.performed += instance.OnIndexTip;
+                @IndexTip.canceled += instance.OnIndexTip;
+                @ThumbTip.started += instance.OnThumbTip;
+                @ThumbTip.performed += instance.OnThumbTip;
+                @ThumbTip.canceled += instance.OnThumbTip;
+            }
+
+            private void UnregisterCallbacks(IHandTrackingLeftActions instance)
+            {
+                @Pinch.started -= instance.OnPinch;
+                @Pinch.performed -= instance.OnPinch;
+                @Pinch.canceled -= instance.OnPinch;
+                @Grab.started -= instance.OnGrab;
+                @Grab.performed -= instance.OnGrab;
+                @Grab.canceled -= instance.OnGrab;
+                @PalmTap.started -= instance.OnPalmTap;
+                @PalmTap.performed -= instance.OnPalmTap;
+                @PalmTap.canceled -= instance.OnPalmTap;
+                @ThumbsUp.started -= instance.OnThumbsUp;
+                @ThumbsUp.performed -= instance.OnThumbsUp;
+                @ThumbsUp.canceled -= instance.OnThumbsUp;
+                @ThumbsDown.started -= instance.OnThumbsDown;
+                @ThumbsDown.performed -= instance.OnThumbsDown;
+                @ThumbsDown.canceled -= instance.OnThumbsDown;
+                @PalmPose.started -= instance.OnPalmPose;
+                @PalmPose.performed -= instance.OnPalmPose;
+                @PalmPose.canceled -= instance.OnPalmPose;
+                @IndexTip.started -= instance.OnIndexTip;
+                @IndexTip.performed -= instance.OnIndexTip;
+                @IndexTip.canceled -= instance.OnIndexTip;
+                @ThumbTip.started -= instance.OnThumbTip;
+                @ThumbTip.performed -= instance.OnThumbTip;
+                @ThumbTip.canceled -= instance.OnThumbTip;
+            }
+
+            public void RemoveCallbacks(IHandTrackingLeftActions instance)
+            {
+                if (m_Wrapper.m_HandTrackingLeftActionsCallbackInterfaces.Remove(instance))
+                    UnregisterCallbacks(instance);
+            }
+
+            public void SetCallbacks(IHandTrackingLeftActions instance)
+            {
+                foreach (var item in m_Wrapper.m_HandTrackingLeftActionsCallbackInterfaces)
+                    UnregisterCallbacks(item);
+                m_Wrapper.m_HandTrackingLeftActionsCallbackInterfaces.Clear();
+                AddCallbacks(instance);
+            }
+        }
+        public HandTrackingLeftActions @HandTrackingLeft => new HandTrackingLeftActions(this);
+
         private int m_IndexControllerSchemeIndex = -1;
         public InputControlScheme IndexControllerScheme
         {
@@ -1634,6 +2140,28 @@ namespace TiltBrush
             void OnPrimaryButton(InputAction.CallbackContext context);
             void OnSecondaryTouch(InputAction.CallbackContext context);
             void OnSecondaryButton(InputAction.CallbackContext context);
+        }
+        public interface IHandTrackingRightActions
+        {
+            void OnPinch(InputAction.CallbackContext context);
+            void OnGrab(InputAction.CallbackContext context);
+            void OnPalmTap(InputAction.CallbackContext context);
+            void OnThumbsUp(InputAction.CallbackContext context);
+            void OnThumbsDown(InputAction.CallbackContext context);
+            void OnPalmPose(InputAction.CallbackContext context);
+            void OnIndexTip(InputAction.CallbackContext context);
+            void OnThumbTip(InputAction.CallbackContext context);
+        }
+        public interface IHandTrackingLeftActions
+        {
+            void OnPinch(InputAction.CallbackContext context);
+            void OnGrab(InputAction.CallbackContext context);
+            void OnPalmTap(InputAction.CallbackContext context);
+            void OnThumbsUp(InputAction.CallbackContext context);
+            void OnThumbsDown(InputAction.CallbackContext context);
+            void OnPalmPose(InputAction.CallbackContext context);
+            void OnIndexTip(InputAction.CallbackContext context);
+            void OnThumbTip(InputAction.CallbackContext context);
         }
     }
 }

@@ -22,7 +22,7 @@ namespace TiltBrush
     public class UnityXRControllerInfo : ControllerInfo
     {
         private UnityEngine.XR.InputDevice device;
-        private readonly UnityXRInputAction actionSet = new();
+        protected readonly UnityXRInputAction actionSet = new();
 
         private Vector2 padAxisPrevious = new Vector2();
         private const float kInputScrollScalar = 0.5f;
@@ -49,7 +49,7 @@ namespace TiltBrush
             Init();
         }
 
-        private void Init()
+        protected virtual void Init()
         {
             device = InputDevices.GetDeviceAtXRNode(isBrush ? XRNode.RightHand : XRNode.LeftHand);
             SetActionMask();

@@ -1034,6 +1034,276 @@
                     "isPartOfComposite": false
                 }
             ]
+        },
+        {
+            "name": "HandTrackingRight",
+            "id": "e7b0c82f-2c3f-4e6f-9988-123456789abc",
+            "actions": [
+                {
+                    "name": "Pinch",
+                    "type": "Value",
+                    "id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Grab",
+                    "type": "Value",
+                    "id": "b2c3d4e5-f678-9012-3456-7890abcdef12",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PalmTap",
+                    "type": "Button",
+                    "id": "c3d4e5f6-7890-1234-5678-90abcdef1234",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "ThumbsUp",
+                    "type": "Button",
+                    "id": "d4e5f678-9012-3456-7890-abcdef123456",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "ThumbsDown",
+                    "type": "Button",
+                    "id": "e5f67890-1234-5678-90ab-cdef12345678",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "PalmPose",
+                    "type": "Value",
+                    "id": "f6789012-3456-7890-abcd-ef1234567890",
+                    "expectedControlType": "Pose",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "IndexTip",
+                    "type": "Value",
+                    "id": "abcdef12-3456-7890-abcd-ef1234567890",
+                    "expectedControlType": "Pose",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "ThumbTip",
+                    "type": "Value",
+                    "id": "12345678-90ab-cdef-1234-567890abcdef",
+                    "expectedControlType": "Pose",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "11111111-2222-3333-4444-555555555555",
+                    "path": "<XRHand>{RightHand}/select",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Pinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "22222222-3333-4444-5555-666666666666",
+                    "path": "<XRHand>{RightHand}/squeeze",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Grab",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "33333333-4444-5555-6666-777777777777",
+                    "path": "<XRHand>{RightHand}/aimPose",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PalmPose",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "44444444-5555-6666-7777-888888888888",
+                    "path": "<XRHand>{RightHand}/indexTip",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "IndexTip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "55555555-6666-7777-8888-999999999999",
+                    "path": "<XRHand>{RightHand}/thumbTip",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ThumbTip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "HandTrackingLeft",
+            "id": "aaaaa82f-2c3f-4e6f-9988-123456789abc",
+            "actions": [
+                {
+                    "name": "Pinch",
+                    "type": "Value",
+                    "id": "bbbbb3d4-e5f6-7890-1234-567890abcdef",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Grab",
+                    "type": "Value",
+                    "id": "cccccd4e5-f678-9012-3456-7890abcdef12",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PalmTap",
+                    "type": "Button",
+                    "id": "ddddde5f6-7890-1234-5678-90abcdef1234",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "ThumbsUp",
+                    "type": "Button",
+                    "id": "eeeeef678-9012-3456-7890-abcdef123456",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "ThumbsDown",
+                    "type": "Button",
+                    "id": "fffff7890-1234-5678-90ab-cdef12345678",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "PalmPose",
+                    "type": "Value",
+                    "id": "abcde9012-3456-7890-abcd-ef1234567890",
+                    "expectedControlType": "Pose",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "IndexTip",
+                    "type": "Value",
+                    "id": "bcdef2-3456-7890-abcd-ef1234567890",
+                    "expectedControlType": "Pose",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "ThumbTip",
+                    "type": "Value",
+                    "id": "cdef678-90ab-cdef-1234-567890abcdef",
+                    "expectedControlType": "Pose",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "11111111-2222-3333-4444-555555555555",
+                    "path": "<XRHand>{LeftHand}/select",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Pinch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "22222222-3333-4444-5555-666666666666",
+                    "path": "<XRHand>{LeftHand}/squeeze",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Grab",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "33333333-4444-5555-6666-777777777777",
+                    "path": "<XRHand>{LeftHand}/aimPose",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PalmPose",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "44444444-5555-6666-7777-888888888888",
+                    "path": "<XRHand>{LeftHand}/indexTip",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "IndexTip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "55555555-6666-7777-8888-999999999999",
+                    "path": "<XRHand>{LeftHand}/thumbTip",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ThumbTip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
         }
     ],
     "controlSchemes": [

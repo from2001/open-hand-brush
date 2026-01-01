@@ -49,6 +49,9 @@ namespace TiltBrush
         Neo3,
         Phoenix,
         Zapbox,
+        HandTracking_Meta,
+        HandTracking_WMR,
+        HandTracking_Generic,
     }
 
     //
@@ -559,6 +562,17 @@ namespace TiltBrush
                 case ControllerStyle.Zapbox:
                     controlsPrefab = m_UnityXRZapboxControlsPrefab;
                     break;
+                case ControllerStyle.HandTracking_Meta:
+                case ControllerStyle.HandTracking_WMR:
+                case ControllerStyle.HandTracking_Generic:
+                    // For now, reuse Oculus Quest controls or a placeholder until hand visuals are ready.
+                    // Ideally, this should be a hand-specific prefab.
+                    // Using Quest controls as a placeholder if available, or just the brush/wand behavior attachment point.
+                    // The design says "HandVisuals" are Phase 3.
+                    // For Phase 1/2, we might just need *a* controller object to attach scripts to.
+                    // Reusing Oculus Quest prefab for Meta/Generic for now as it's the closest reference.
+                    controlsPrefab = m_UnityXRQuestControlsPrefab;
+                    break;
                 case ControllerStyle.Gvr:
                     controlsPrefab = m_GvrPointerControlsPrefab;
                     break;
@@ -612,6 +626,13 @@ namespace TiltBrush
             // else
             if (App.Config.m_SdkMode == SdkMode.UnityXR)
             {
+                var style = behavior.ControllerGeometry.Style;
+                if (style == ControllerStyle.HandTracking_Meta ||
+                    style == ControllerStyle.HandTracking_WMR ||
+                    style == ControllerStyle.HandTracking_Generic)
+                {
+                    return new HandTrackingControllerInfo(behavior, isLeftHand);
+                }
                 return new UnityXRControllerInfo(behavior, isLeftHand);
             }
             /*else if (App.Config.m_SdkMode == SdkMode.Gvr)
@@ -706,6 +727,14 @@ namespace TiltBrush
                     UnityXRFinishControllerInit(device);
                 }
             }
+            else if ((device.characteristics & InputDeviceCharacteristics.HandTracking) == InputDeviceCharacteristics.HandTracking)
+            {
+                Debug.Log($"Hand Tracking Device: {device.manufacturer}, {device.name}");
+                if (IsInitializingUnityXR)
+                {
+                    UnityXRFinishControllerInit(device);
+                }
+            }
             else
             {
                 Debug.LogWarning("Unrecognised device connected: {device.manufacturer}, {device.name}");
@@ -756,6 +785,22 @@ namespace TiltBrush
             else if (device.name.StartsWith("Zapbox"))
             {
                 SetControllerStyle(ControllerStyle.Zapbox);
+            }
+            else if ((device.characteristics & InputDeviceCharacteristics.HandTracking) != 0)
+            {
+                // Detect Hand Tracking Style
+                if (device.manufacturer.Contains("Oculus") || device.name.Contains("Oculus"))
+                {
+                    SetControllerStyle(ControllerStyle.HandTracking_Meta);
+                }
+                else if (device.name.Contains("Windows MR"))
+                {
+                    SetControllerStyle(ControllerStyle.HandTracking_WMR);
+                }
+                else
+                {
+                    SetControllerStyle(ControllerStyle.HandTracking_Generic);
+                }
             }
             else
             {
