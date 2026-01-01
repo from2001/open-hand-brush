@@ -279,6 +279,19 @@ MonoBehaviour:
   m_Name: OpenBrushExportPlugin
   m_EditorClassIdentifier: 
   enabled: 1
+--- !u!114 &-457770552780599379
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c261146868c45eb4eb6b9987bd8c9084, type: 3}
+  m_Name: OpenBrushExportPlugin
+  m_EditorClassIdentifier: 
+  enabled: 1
 --- !u!114 &1
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -305,12 +318,12 @@ MonoBehaviour:
   - {fileID: -5020980606651475385}
   - {fileID: 8372111537548844026}
   - {fileID: -7716978867629807533}
-  - {fileID: 6916234453510156686}
   - {fileID: -2913368442722201512}
   - {fileID: -6871233445226533543}
   - {fileID: -4070862177138860178}
-  - {fileID: 637454249380963975}
-  - {fileID: -7011229683044967540}
+  - {fileID: 8110318471240639545}
+  - {fileID: 4153753163470555098}
+  - {fileID: 6405008998685567547}
   ExportPlugins:
   - {fileID: 242952683485160214}
   - {fileID: -5728475199642485532}
@@ -322,11 +335,11 @@ MonoBehaviour:
   - {fileID: -7373113640993280472}
   - {fileID: 7420168740226561727}
   - {fileID: -6755212205620999988}
-  - {fileID: -682178813687408182}
   - {fileID: -8874749437110775378}
   - {fileID: 2593049991224130751}
   - {fileID: -1747776196752816388}
   - {fileID: 8152404127141299315}
+  - {fileID: -457770552780599379}
   exportNames: 1
   exportFullPath: 0
   EditorExportTransformMode: 0
@@ -408,6 +421,19 @@ MonoBehaviour:
   m_Name: SpriteRendererExport
   m_EditorClassIdentifier: 
   enabled: 1
+--- !u!114 &4153753163470555098
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9a3fd901e1e4ecdb175e939718d5f76, type: 3}
+  m_Name: PolyLegacyGltfImport
+  m_EditorClassIdentifier: 
+  enabled: 1
 --- !u!114 &5798040331557388862
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -445,6 +471,19 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7dca6a7cdc544a17b19918041bc59d14, type: 3}
   m_Name: DracoImport
+  m_EditorClassIdentifier: 
+  enabled: 1
+--- !u!114 &6405008998685567547
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17db1d580a51435d8ac25324d3ff3457, type: 3}
+  m_Name: EnsureUniquePathsImport
   m_EditorClassIdentifier: 
   enabled: 1
 --- !u!114 &6408916617862751518
@@ -510,6 +549,19 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 984138db70144b97b48597182a21b46c, type: 3}
   m_Name: TextureTransformExport
+  m_EditorClassIdentifier: 
+  enabled: 1
+--- !u!114 &8110318471240639545
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6843a59b1a844430b7b7c08e8711a6d7, type: 3}
+  m_Name: OpenBrushLightsImport
   m_EditorClassIdentifier: 
   enabled: 1
 --- !u!114 &8152404127141299315

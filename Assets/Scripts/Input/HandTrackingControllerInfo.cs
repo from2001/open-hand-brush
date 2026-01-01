@@ -21,7 +21,7 @@ namespace TiltBrush
     public class HandTrackingControllerInfo : UnityXRControllerInfo
     {
         private HandTrackingGestureRecognizer m_Recognizer;
-        private InputDevice m_HandDevice;
+        private UnityEngine.XR.InputDevice m_HandDevice;
         private bool m_IsLeftHand;
 
         public HandTrackingControllerInfo(BaseControllerBehavior behavior, bool isLeftHand)
@@ -46,7 +46,7 @@ namespace TiltBrush
             actionSet.Wand.Disable();
 
             InputDeviceCharacteristics chars = InputDeviceCharacteristics.HandTracking | (m_IsLeftHand ? InputDeviceCharacteristics.Left : InputDeviceCharacteristics.Right);
-            var devices = new System.Collections.Generic.List<InputDevice>();
+            var devices = new System.Collections.Generic.List<UnityEngine.XR.InputDevice>();
             InputDevices.GetDevicesWithCharacteristics(chars, devices);
             if (devices.Count > 0)
             {

@@ -1093,7 +1093,7 @@ namespace TiltBrush
                 },
                 {
                     ""name"": ""ThumbsUp"",
-                    ""type": ""Button"",
+                    ""type"": ""Button"",
                     ""id"": ""d4e5f678-9012-3456-7890-abcdef123456"",
                     ""expectedControlType"": ""Button"",
                     ""processors"": """",
@@ -1102,7 +1102,7 @@ namespace TiltBrush
                 },
                 {
                     ""name"": ""ThumbsDown"",
-                    ""type": ""Button"",
+                    ""type"": ""Button"",
                     ""id"": ""e5f67890-1234-5678-90ab-cdef12345678"",
                     ""expectedControlType"": ""Button"",
                     ""processors"": """",
@@ -1111,7 +1111,7 @@ namespace TiltBrush
                 },
                 {
                     ""name"": ""PalmPose"",
-                    ""type": ""Value"",
+                    ""type"": ""Value"",
                     ""id"": ""f6789012-3456-7890-abcd-ef1234567890"",
                     ""expectedControlType"": ""Pose"",
                     ""processors"": """",
@@ -1120,7 +1120,7 @@ namespace TiltBrush
                 },
                 {
                     ""name"": ""IndexTip"",
-                    ""type": ""Value"",
+                    ""type"": ""Value"",
                     ""id"": ""abcdef12-3456-7890-abcd-ef1234567890"",
                     ""expectedControlType"": ""Pose"",
                     ""processors"": """",
@@ -1129,7 +1129,7 @@ namespace TiltBrush
                 },
                 {
                     ""name"": ""ThumbTip"",
-                    ""type": ""Value"",
+                    ""type"": ""Value"",
                     ""id"": ""12345678-90ab-cdef-1234-567890abcdef"",
                     ""expectedControlType"": ""Pose"",
                     ""processors"": """",
@@ -1523,6 +1523,13 @@ namespace TiltBrush
         {
             return asset.FindBinding(bindingMask, out action);
         }
+
+        public InputActionMap FindActionMap(string nameOrId, bool throwIfNotFound = false)
+        {
+            return asset.FindActionMap(nameOrId, throwIfNotFound);
+        }
+
+        public IEnumerable<InputActionMap> actionMaps => asset.actionMaps;
 
         // Brush
         private readonly InputActionMap m_Brush;
